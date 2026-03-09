@@ -1,0 +1,602 @@
+[
+  {
+    "product_id": 1,
+    "naam": "Dell Laptop",
+    "prijs": 142.18,
+    "voorraad": 89
+  },
+  {
+    "product_id": 2,
+    "naam": "Dell Headset",
+    "prijs": 621.98,
+    "voorraad": 81
+  },
+  {
+    "product_id": 3,
+    "naam": "Samsung Headset",
+    "prijs": 454.47,
+    "voorraad": 44
+  },
+  {
+    "product_id": 4,
+    "naam": "Sony Router",
+    "prijs": 959.02,
+    "voorraad": 80
+  },
+  {
+    "product_id": 5,
+    "naam": "Logitech SSD",
+    "prijs": 642.1,
+    "voorraad": 24
+  },
+  {
+    "product_id": 6,
+    "naam": "Asus Laptop",
+    "prijs": 523.98,
+    "voorraad": 66
+  },
+  {
+    "product_id": 7,
+    "naam": "Asus SSD",
+    "prijs": 314.63,
+    "voorraad": 40
+  },
+  {
+    "product_id": 8,
+    "naam": "Asus Muis",
+    "prijs": 519.69,
+    "voorraad": 21
+  },
+  {
+    "product_id": 9,
+    "naam": "HP Router",
+    "prijs": 124.35,
+    "voorraad": 96
+  },
+  {
+    "product_id": 10,
+    "naam": "HP Toetsenbord",
+    "prijs": 702.03,
+    "voorraad": 7
+  },
+  {
+    "product_id": 11,
+    "naam": "Lenovo Webcam",
+    "prijs": 236.45,
+    "voorraad": 32
+  },
+  {
+    "product_id": 12,
+    "naam": "Asus Monitor",
+    "prijs": 967.07,
+    "voorraad": 60
+  },
+  {
+    "product_id": 13,
+    "naam": "Dell Router",
+    "prijs": 961.44,
+    "voorraad": 88
+  },
+  {
+    "product_id": 14,
+    "naam": "Apple Router",
+    "prijs": 152.61,
+    "voorraad": 63
+  },
+  {
+    "product_id": 15,
+    "naam": "HP Powerbank",
+    "prijs": 606.03,
+    "voorraad": 69
+  },
+  {
+    "product_id": 16,
+    "naam": "Sony Laptop",
+    "prijs": 152.43,
+    "voorraad": 82
+  },
+  {
+    "product_id": 17,
+    "naam": "Lenovo Smartphone",
+    "prijs": 163.47,
+    "voorraad": 56
+  },
+  {
+    "product_id": 18,
+    "naam": "Sony Webcam",
+    "prijs": 419.02,
+    "voorraad": 52
+  },
+  {
+    "product_id": 19,
+    "naam": "Asus Microfoon",
+    "prijs": 161.16,
+    "voorraad": 37
+  },
+  {
+    "product_id": 20,
+    "naam": "Lenovo SSD",
+    "prijs": 139.26,
+    "voorraad": 64
+  },
+  {
+    "product_id": 21,
+    "naam": "Apple Headset",
+    "prijs": 26.37,
+    "voorraad": 37
+  },
+  {
+    "product_id": 22,
+    "naam": "Lenovo Printer",
+    "prijs": 466.41,
+    "voorraad": 81
+  },
+  {
+    "product_id": 23,
+    "naam": "Sony Powerbank",
+    "prijs": 544.44,
+    "voorraad": 75
+  },
+  {
+    "product_id": 24,
+    "naam": "Logitech Smartphone",
+    "prijs": 992.12,
+    "voorraad": 17
+  },
+  {
+    "product_id": 25,
+    "naam": "Dell Printer",
+    "prijs": 514.44,
+    "voorraad": 84
+  },
+  {
+    "product_id": 26,
+    "naam": "Lenovo Muis",
+    "prijs": 81.26,
+    "voorraad": 78
+  },
+  {
+    "product_id": 27,
+    "naam": "Sony Headset",
+    "prijs": 188.34,
+    "voorraad": 0
+  },
+  {
+    "product_id": 28,
+    "naam": "Dell Microfoon",
+    "prijs": 800.0,
+    "voorraad": 52
+  },
+  {
+    "product_id": 29,
+    "naam": "Sony Tablet",
+    "prijs": 663.64,
+    "voorraad": 100
+  },
+  {
+    "product_id": 30,
+    "naam": "Apple Monitor",
+    "prijs": 216.57,
+    "voorraad": 57
+  },
+  {
+    "product_id": 31,
+    "naam": "Sony Printer",
+    "prijs": 130.16,
+    "voorraad": 66
+  },
+  {
+    "product_id": 32,
+    "naam": "Lenovo Headset",
+    "prijs": 446.76,
+    "voorraad": 24
+  },
+  {
+    "product_id": 33,
+    "naam": "Lenovo Toetsenbord",
+    "prijs": 362.0,
+    "voorraad": 40
+  },
+  {
+    "product_id": 34,
+    "naam": "Sony Toetsenbord",
+    "prijs": 409.02,
+    "voorraad": 38
+  },
+  {
+    "product_id": 35,
+    "naam": "Apple Muis",
+    "prijs": 430.95,
+    "voorraad": 81
+  },
+  {
+    "product_id": 36,
+    "naam": "Samsung Smartphone",
+    "prijs": 651.42,
+    "voorraad": 51
+  },
+  {
+    "product_id": 37,
+    "naam": "Apple Smartphone",
+    "prijs": 850.23,
+    "voorraad": 96
+  },
+  {
+    "product_id": 38,
+    "naam": "Samsung Laptop",
+    "prijs": 10.14,
+    "voorraad": 50
+  },
+  {
+    "product_id": 39,
+    "naam": "HP Muis",
+    "prijs": 107.39,
+    "voorraad": 12
+  },
+  {
+    "product_id": 40,
+    "naam": "Lenovo Laptop",
+    "prijs": 739.85,
+    "voorraad": 66
+  },
+  {
+    "product_id": 41,
+    "naam": "Samsung Toetsenbord",
+    "prijs": 945.9,
+    "voorraad": 69
+  },
+  {
+    "product_id": 42,
+    "naam": "Dell Webcam",
+    "prijs": 856.51,
+    "voorraad": 11
+  },
+  {
+    "product_id": 43,
+    "naam": "Asus Tablet",
+    "prijs": 746.23,
+    "voorraad": 44
+  },
+  {
+    "product_id": 44,
+    "naam": "HP Webcam",
+    "prijs": 963.59,
+    "voorraad": 2
+  },
+  {
+    "product_id": 45,
+    "naam": "Logitech Powerbank",
+    "prijs": 615.63,
+    "voorraad": 7
+  },
+  {
+    "product_id": 46,
+    "naam": "Samsung Webcam",
+    "prijs": 518.53,
+    "voorraad": 20
+  },
+  {
+    "product_id": 47,
+    "naam": "Dell Muis",
+    "prijs": 649.92,
+    "voorraad": 25
+  },
+  {
+    "product_id": 48,
+    "naam": "Asus Headset",
+    "prijs": 601.0,
+    "voorraad": 1
+  },
+  {
+    "product_id": 49,
+    "naam": "HP Smartphone",
+    "prijs": 29.35,
+    "voorraad": 82
+  },
+  {
+    "product_id": 50,
+    "naam": "Samsung SSD",
+    "prijs": 120.1,
+    "voorraad": 32
+  },
+  {
+    "product_id": 51,
+    "naam": "Dell Monitor",
+    "prijs": 807.65,
+    "voorraad": 35
+  },
+  {
+    "product_id": 52,
+    "naam": "Samsung Printer",
+    "prijs": 538.59,
+    "voorraad": 45
+  },
+  {
+    "product_id": 53,
+    "naam": "Lenovo Router",
+    "prijs": 558.31,
+    "voorraad": 12
+  },
+  {
+    "product_id": 54,
+    "naam": "Dell SSD",
+    "prijs": 140.3,
+    "voorraad": 10
+  },
+  {
+    "product_id": 55,
+    "naam": "Samsung Router",
+    "prijs": 601.5,
+    "voorraad": 74
+  },
+  {
+    "product_id": 56,
+    "naam": "Samsung Microfoon",
+    "prijs": 766.07,
+    "voorraad": 27
+  },
+  {
+    "product_id": 57,
+    "naam": "HP Microfoon",
+    "prijs": 567.28,
+    "voorraad": 62
+  },
+  {
+    "product_id": 58,
+    "naam": "Sony SSD",
+    "prijs": 847.11,
+    "voorraad": 43
+  },
+  {
+    "product_id": 59,
+    "naam": "Dell Smartphone",
+    "prijs": 236.74,
+    "voorraad": 23
+  },
+  {
+    "product_id": 60,
+    "naam": "Asus Smartphone",
+    "prijs": 194.67,
+    "voorraad": 56
+  },
+  {
+    "product_id": 61,
+    "naam": "Logitech Monitor",
+    "prijs": 930.97,
+    "voorraad": 66
+  },
+  {
+    "product_id": 62,
+    "naam": "Logitech Router",
+    "prijs": 624.42,
+    "voorraad": 5
+  },
+  {
+    "product_id": 63,
+    "naam": "Apple Printer",
+    "prijs": 593.06,
+    "voorraad": 92
+  },
+  {
+    "product_id": 64,
+    "naam": "Logitech Webcam",
+    "prijs": 510.57,
+    "voorraad": 58
+  },
+  {
+    "product_id": 65,
+    "naam": "Apple SSD",
+    "prijs": 815.45,
+    "voorraad": 14
+  },
+  {
+    "product_id": 66,
+    "naam": "HP Laptop",
+    "prijs": 569.41,
+    "voorraad": 43
+  },
+  {
+    "product_id": 67,
+    "naam": "Asus Webcam",
+    "prijs": 729.0,
+    "voorraad": 34
+  },
+  {
+    "product_id": 68,
+    "naam": "HP Tablet",
+    "prijs": 258.11,
+    "voorraad": 14
+  },
+  {
+    "product_id": 69,
+    "naam": "Asus Router",
+    "prijs": 551.2,
+    "voorraad": 86
+  },
+  {
+    "product_id": 70,
+    "naam": "Lenovo Microfoon",
+    "prijs": 930.2,
+    "voorraad": 37
+  },
+  {
+    "product_id": 71,
+    "naam": "Samsung Monitor",
+    "prijs": 698.1,
+    "voorraad": 17
+  },
+  {
+    "product_id": 72,
+    "naam": "Apple Microfoon",
+    "prijs": 629.52,
+    "voorraad": 56
+  },
+  {
+    "product_id": 73,
+    "naam": "Sony Microfoon",
+    "prijs": 392.57,
+    "voorraad": 34
+  },
+  {
+    "product_id": 74,
+    "naam": "Asus Toetsenbord",
+    "prijs": 663.94,
+    "voorraad": 32
+  },
+  {
+    "product_id": 75,
+    "naam": "Dell Toetsenbord",
+    "prijs": 216.36,
+    "voorraad": 21
+  },
+  {
+    "product_id": 76,
+    "naam": "Dell Powerbank",
+    "prijs": 8.53,
+    "voorraad": 42
+  },
+  {
+    "product_id": 77,
+    "naam": "Logitech Headset",
+    "prijs": 895.64,
+    "voorraad": 29
+  },
+  {
+    "product_id": 78,
+    "naam": "Logitech Laptop",
+    "prijs": 633.64,
+    "voorraad": 63
+  },
+  {
+    "product_id": 79,
+    "naam": "Apple Webcam",
+    "prijs": 628.87,
+    "voorraad": 46
+  },
+  {
+    "product_id": 80,
+    "naam": "HP SSD",
+    "prijs": 950.38,
+    "voorraad": 21
+  },
+  {
+    "product_id": 81,
+    "naam": "Logitech Printer",
+    "prijs": 81.45,
+    "voorraad": 21
+  },
+  {
+    "product_id": 82,
+    "naam": "Apple Laptop",
+    "prijs": 395.29,
+    "voorraad": 92
+  },
+  {
+    "product_id": 83,
+    "naam": "Logitech Tablet",
+    "prijs": 263.05,
+    "voorraad": 7
+  },
+  {
+    "product_id": 84,
+    "naam": "Asus Powerbank",
+    "prijs": 973.36,
+    "voorraad": 25
+  },
+  {
+    "product_id": 85,
+    "naam": "Lenovo Monitor",
+    "prijs": 972.25,
+    "voorraad": 19
+  },
+  {
+    "product_id": 86,
+    "naam": "Logitech Microfoon",
+    "prijs": 662.74,
+    "voorraad": 70
+  },
+  {
+    "product_id": 87,
+    "naam": "Logitech Muis",
+    "prijs": 706.75,
+    "voorraad": 38
+  },
+  {
+    "product_id": 88,
+    "naam": "Sony Muis",
+    "prijs": 979.47,
+    "voorraad": 53
+  },
+  {
+    "product_id": 89,
+    "naam": "Lenovo Tablet",
+    "prijs": 453.19,
+    "voorraad": 53
+  },
+  {
+    "product_id": 90,
+    "naam": "Asus Printer",
+    "prijs": 454.36,
+    "voorraad": 73
+  },
+  {
+    "product_id": 91,
+    "naam": "HP Printer",
+    "prijs": 267.94,
+    "voorraad": 32
+  },
+  {
+    "product_id": 92,
+    "naam": "Apple Powerbank",
+    "prijs": 219.72,
+    "voorraad": 56
+  },
+  {
+    "product_id": 93,
+    "naam": "HP Headset",
+    "prijs": 503.86,
+    "voorraad": 46
+  },
+  {
+    "product_id": 94,
+    "naam": "Apple Toetsenbord",
+    "prijs": 42.35,
+    "voorraad": 20
+  },
+  {
+    "product_id": 95,
+    "naam": "Samsung Powerbank",
+    "prijs": 239.65,
+    "voorraad": 53
+  },
+  {
+    "product_id": 96,
+    "naam": "Logitech Toetsenbord",
+    "prijs": 161.12,
+    "voorraad": 94
+  },
+  {
+    "product_id": 97,
+    "naam": "Dell Tablet",
+    "prijs": 205.8,
+    "voorraad": 98
+  },
+  {
+    "product_id": 98,
+    "naam": "Lenovo Powerbank",
+    "prijs": 457.65,
+    "voorraad": 32
+  },
+  {
+    "product_id": 99,
+    "naam": "Sony Monitor",
+    "prijs": 882.55,
+    "voorraad": 8
+  },
+  {
+    "product_id": 100,
+    "naam": "HP Monitor",
+    "prijs": 785.43,
+    "voorraad": 78
+  }
+]
